@@ -1,0 +1,8 @@
+.next
+node_modules
+.git
+.openai
+.env*
+out
+test-results
+screenshots
